@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Project Brain Map — Strategic Intervention</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js"></script>
+</head>
+<body>
+  <div id="root">
+    <!-- Topbar -->
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div style="display:flex; flex-direction:column; gap: 1px;">
+          <div class="brand-title">AI Strategy — Project Brain Map</div>
+          <div class="brand-sub">Market neutrality → Strategic intervention · IL</div>
+        </div>
+      </div>
+      <div class="topbar-divider"></div>
+      <div class="topbar-section" id="filter-bar"></div>
+      <div class="topbar-actions">
+        <button class="ghost-btn sync-btn" id="btn-sync-status" title="Drive sync status">
+          <span class="sync-dot" id="sync-dot"></span>
+          <span id="sync-label">Synced</span>
+          <span class="kbd" id="sync-age">·</span>
+        </button>
+        <button class="ghost-btn" id="btn-collapse-all" title="Collapse all">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4v6H3"/><path d="M21 14h-6v6"/><path d="M15 4v6h6"/><path d="M3 14h6v6"/></svg>
+          Collapse
+        </button>
+        <button class="ghost-btn" id="btn-expand-all" title="Expand all">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6"/><path d="M21 15v6h-6"/><path d="M21 9V3h-6"/><path d="M3 15v6h6"/></svg>
+          Expand all
+        </button>
+      </div>
+    </div>
+
+    <!-- Stage -->
+    <div class="stage">
+      <div class="canvas-wrap">
+        <svg id="map-svg"></svg>
+      </div>
+
+      <!-- Legend -->
+      <div class="legend">
+        <div class="legend-title">Categories</div>
+        <div class="legend-row"><span class="legend-swatch" style="background: var(--cat-industrial); color: var(--cat-industrial);"></span>Industrial Policy</div>
+        <div class="legend-row"><span class="legend-swatch" style="background: var(--cat-porter); color: var(--cat-porter);"></span>Strategic Placement</div>
+        <div class="legend-row"><span class="legend-swatch" style="background: var(--cat-valuechain); color: var(--cat-valuechain);"></span>AI Value Chain</div>
+        <div class="legend-row"><span class="legend-swatch" style="background: var(--cat-policy); color: var(--cat-policy);"></span>Policy &amp; Execution</div>
+      </div>
+
+      <!-- Zoom -->
+      <div class="zoom-readout" id="zoom-readout">ZOOM 100%</div>
+      <div class="zoom-ctrl">
+        <button id="zoom-in" title="Zoom in">+</button>
+        <button id="zoom-fit" title="Fit to view">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V5a2 2 0 0 1 2-2h4"/><path d="M21 9V5a2 2 0 0 0-2-2h-4"/><path d="M3 15v4a2 2 0 0 0 2 2h4"/><path d="M21 15v4a2 2 0 0 1-2 2h-4"/></svg>
+        </button>
+        <button id="zoom-out" title="Zoom out">−</button>
+      </div>
+
+      <!-- Hint -->
+      <div class="empty-hint" id="empty-hint">
+        <span class="pulse"></span>
+        Click any node to open its deep-dive
+      </div>
+
+      <!-- Detail panel (slides in) -->
+      <aside class="detail-panel" id="detail-panel"></aside>
+    </div>
+
+    <!-- Sync modal -->
+    <div class="sync-modal" id="sync-modal" aria-hidden="true">
+      <div class="sync-modal-backdrop" data-sync-close></div>
+      <div class="sync-modal-body" role="dialog" aria-labelledby="sync-modal-title">
+        <button class="sync-modal-close" data-sync-close aria-label="Close">×</button>
+        <div class="sync-modal-head">
+          <div class="sync-modal-eyebrow">
+            <span class="sync-pulse"></span>
+            Drive Sync · scheduled refresh
+          </div>
+          <h2 class="sync-modal-title" id="sync-modal-title">Auto-refresh from Google Drive</h2>
+          <div class="sync-modal-sub" id="sync-modal-sub">
+            Every <strong>3 days at 22:00 Asia/Jerusalem</strong>, your calendar fires a reminder. Sending one short message in chat re-runs the Drive scan and refreshes every reference card on the map.
+          </div>
+        </div>
+
+        <div class="sync-stat-grid">
+          <div class="sync-stat">
+            <div class="sync-stat-label">Last synced</div>
+            <div class="sync-stat-value" id="sync-stat-last">—</div>
+            <div class="sync-stat-meta" id="sync-stat-last-meta">—</div>
+          </div>
+          <div class="sync-stat">
+            <div class="sync-stat-label">Next reminder</div>
+            <div class="sync-stat-value" id="sync-stat-next">—</div>
+            <div class="sync-stat-meta" id="sync-stat-next-meta">in your calendar</div>
+          </div>
+          <div class="sync-stat">
+            <div class="sync-stat-label">Indexed</div>
+            <div class="sync-stat-value" id="sync-stat-files">—</div>
+            <div class="sync-stat-meta">files across <span id="sync-stat-nodes">—</span> nodes</div>
+          </div>
+        </div>
+
+        <div class="sync-step-list">
+          <div class="sync-step">
+            <div class="sync-step-num">1</div>
+            <div class="sync-step-body">
+              <div class="sync-step-title">Calendar fires the reminder</div>
+              <div class="sync-step-text">A recurring popup + email notifies you every 3 days at 22:00. Open the linked chat from your phone or laptop.</div>
+            </div>
+          </div>
+          <div class="sync-step">
+            <div class="sync-step-num">2</div>
+            <div class="sync-step-body">
+              <div class="sync-step-title">Send the trigger prompt</div>
+              <div class="sync-step-text">Paste this one-liner into the project chat:</div>
+              <div class="sync-prompt-row">
+                <code class="sync-prompt-code" id="sync-prompt-code">sync drive — pull latest references from the shared folder and update drive_refs.js</code>
+                <button class="ghost-btn sync-copy-btn" id="sync-copy-btn">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span id="sync-copy-label">Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="sync-step">
+            <div class="sync-step-num">3</div>
+            <div class="sync-step-body">
+              <div class="sync-step-title">References refresh in place</div>
+              <div class="sync-step-text">The Drive folder is re-scanned, <code class="inline-code">drive_refs.js</code> is regenerated, and every node's "From your Drive" section updates on next load.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sync-actions">
+          <a class="ghost-btn primary" id="sync-folder-link" href="#" target="_blank" rel="noopener noreferrer">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            Open Drive folder
+          </a>
+          <button class="ghost-btn" data-sync-close>Got it</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="drive_refs.js"></script>
+  <script src="tweaks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

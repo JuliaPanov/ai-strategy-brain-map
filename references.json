@@ -1,0 +1,488 @@
+{
+  "$schema": "./references.schema.json",
+  "meta": {
+    "title": "AI Strategy — Reference Database",
+    "description": "Drive-sourced reference corpus for the AI Project Brain Map, keyed by node ID.",
+    "source": "Google Drive — AI Strategy",
+    "folderUrl": "https://drive.google.com/drive/folders/1uJ84NbIS1vJk4V13hsGTYY4k1Yc6YwL8",
+    "lastSyncedAt": "2026-05-27T10:58:00Z",
+    "intervalDays": 3,
+    "scheduleAnchor": "2026-05-30T22:00:00+03:00",
+    "scheduleLabel": "Every 3 days · 22:00 Asia/Jerusalem",
+    "totalFiles": 65,
+    "totalNodes": 8
+  },
+  "nodes": {
+    "root": [
+      {
+        "id": "15GmyL6-hiigPMKA2sIOsIn56rxhlWr9z7bhzkGSN0og",
+        "title": "Governments in the AI Race — Strategic Intervention deck",
+        "mime": "presentation",
+        "modified": "2026-05-24",
+        "url": "https://docs.google.com/presentation/d/15GmyL6-hiigPMKA2sIOsIn56rxhlWr9z7bhzkGSN0og/edit"
+      },
+      {
+        "id": "1r6dZcibCmAzEw0ddweFvEHB-XwiUcodO",
+        "title": "RAND — Prisoners' Dilemma in the Race to AGI",
+        "mime": "pdf",
+        "modified": "2025-12-11",
+        "url": "https://drive.google.com/file/d/1r6dZcibCmAzEw0ddweFvEHB-XwiUcodO/view"
+      }
+    ],
+    "t1": [
+      {
+        "id": "1OuhoJAKSUdQuN0MFjb_Wb6Ucm2J1kuJ1",
+        "title": "The Textbook Case for Industrial Policy — Theory Meets Data",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1OuhoJAKSUdQuN0MFjb_Wb6Ucm2J1kuJ1/view"
+      },
+      {
+        "id": "1tmjSpdjt0fVNCx9QcVS4ZILnnWvBdos3",
+        "title": "The New Economics of Industrial Policy",
+        "mime": "pdf",
+        "modified": "2026-05-13",
+        "url": "https://drive.google.com/file/d/1tmjSpdjt0fVNCx9QcVS4ZILnnWvBdos3/view"
+      },
+      {
+        "id": "1lKlfVoPfOgEcUGvOw_s2PkLvZT31t2xT",
+        "title": "Industrial Policy for Development — Approaches in the 21st Century",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1lKlfVoPfOgEcUGvOw_s2PkLvZT31t2xT/view"
+      },
+      {
+        "id": "1kJNVhv8yL6VM-sl-4lCiawv0XbfjE1DK",
+        "title": "IMF — The Return of Industrial Policy in Data",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1kJNVhv8yL6VM-sl-4lCiawv0XbfjE1DK/view"
+      },
+      {
+        "id": "1wXu7pWiX_gBCTHd22Q4kvSu6j8AH8ZX8",
+        "title": "IMF — The Return of Industrial Policy",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1wXu7pWiX_gBCTHd22Q4kvSu6j8AH8ZX8/view"
+      },
+      {
+        "id": "1y3lpkeHYS19QEM2SWF1or7n2bE17zD5X",
+        "title": "IMF — Industrial Policies: Handle With Care",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1y3lpkeHYS19QEM2SWF1or7n2bE17zD5X/view"
+      },
+      {
+        "id": "1lBqwyz1OO6gvnb4l_bxxtE1MD2WasxW8",
+        "title": "Economic Policy Challenges for the Age of AI (2025)",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1lBqwyz1OO6gvnb4l_bxxtE1MD2WasxW8/view"
+      },
+      {
+        "id": "19jK8Cv51uzig4yS4J4eSlBCKh1-lpPxq",
+        "title": "The Anatomy of Failed Historical Transitions",
+        "mime": "pdf",
+        "modified": "2026-05-06",
+        "url": "https://drive.google.com/file/d/19jK8Cv51uzig4yS4J4eSlBCKh1-lpPxq/view"
+      },
+      {
+        "id": "1Dlc3uP1933UkrtrKmXZP8nGe5RbcZjwy",
+        "title": "PP 04-26 — Ian Lesser",
+        "mime": "pdf",
+        "modified": "2026-05-20",
+        "url": "https://drive.google.com/file/d/1Dlc3uP1933UkrtrKmXZP8nGe5RbcZjwy/view"
+      }
+    ],
+    "t3-1a": [
+      {
+        "id": "1iiKKqlLkLtcT7MJNmKPoKV7LZQkIhvPJ",
+        "title": "IEA — Global Critical Minerals Outlook 2025",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1iiKKqlLkLtcT7MJNmKPoKV7LZQkIhvPJ/view"
+      },
+      {
+        "id": "1gb2hpBoMTP4r6uOmIlUJ7PEsWOFTFdGx",
+        "title": "IEA / OECD — Traceability in Critical Mineral Supply Chains (2025)",
+        "mime": "pdf",
+        "modified": "2026-05-19",
+        "url": "https://drive.google.com/file/d/1gb2hpBoMTP4r6uOmIlUJ7PEsWOFTFdGx/view"
+      },
+      {
+        "id": "1TzqXcJ_D-2TW_RnGY1i3EUwkvkXpE6zY",
+        "title": "UN — Critical Minerals, Critical Decisions (2025)",
+        "mime": "pdf",
+        "modified": "2026-05-19",
+        "url": "https://drive.google.com/file/d/1TzqXcJ_D-2TW_RnGY1i3EUwkvkXpE6zY/view"
+      },
+      {
+        "id": "1cr7Fu8VVKMlzZ8zB1fXnZoOeZLYTxO67",
+        "title": "Critical Stocks, Critical Stakes (2025)",
+        "mime": "pdf",
+        "modified": "2026-05-19",
+        "url": "https://drive.google.com/file/d/1cr7Fu8VVKMlzZ8zB1fXnZoOeZLYTxO67/view"
+      },
+      {
+        "id": "1ztY6vS2kGKvdrMB7VkVllYesGEzglljh",
+        "title": "Critical Minerals Report (merged)",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1ztY6vS2kGKvdrMB7VkVllYesGEzglljh/view"
+      },
+      {
+        "id": "12_w5PLshefel7ua9R4MuTbqDFsCbGhKE",
+        "title": "Critical Minerals Report",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/12_w5PLshefel7ua9R4MuTbqDFsCbGhKE/view"
+      },
+      {
+        "id": "1pjk3czoyTHBdw06Z0_Uuh-EX5EYHxhAh",
+        "title": "Heydari et al. — Review of Critical Mineral Supply Chains (2025)",
+        "mime": "pdf",
+        "modified": "2026-05-19",
+        "url": "https://drive.google.com/file/d/1pjk3czoyTHBdw06Z0_Uuh-EX5EYHxhAh/view"
+      },
+      {
+        "id": "1Eebr5igHKS5vRd9kot6_UfBWBb9MuaBs",
+        "title": "Critical Minerals and Renewable Energy",
+        "mime": "pdf",
+        "modified": "2026-05-19",
+        "url": "https://drive.google.com/file/d/1Eebr5igHKS5vRd9kot6_UfBWBb9MuaBs/view"
+      },
+      {
+        "id": "1FrtyOuz8LwDQtKGQhKaaVCZn-Fb2NPaO",
+        "title": "Critical Minerals and Great Power Competition",
+        "mime": "pdf",
+        "modified": "2026-05-19",
+        "url": "https://drive.google.com/file/d/1FrtyOuz8LwDQtKGQhKaaVCZn-Fb2NPaO/view"
+      },
+      {
+        "id": "1-87u824p2USI6vC-rkapTmVNi7-PWxKn",
+        "title": "JPMorgan — Breaking Critical Mineral Chokepoints (2026)",
+        "mime": "pdf",
+        "modified": "2026-05-19",
+        "url": "https://drive.google.com/file/d/1-87u824p2USI6vC-rkapTmVNi7-PWxKn/view"
+      },
+      {
+        "id": "1NGD5S86tMv9_BOHoTIZDuzUg3ctsecxL",
+        "title": "A Conceptual Framework for Mineral Supply-Chain Traceability",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1NGD5S86tMv9_BOHoTIZDuzUg3ctsecxL/view"
+      },
+      {
+        "id": "1Cau2niFXaQ0oAglKKugOFxuRrFyvePOI",
+        "title": "Fernandez (2026) — Conceptual Framework for Mineral Supply-Chain Traceability",
+        "mime": "pdf",
+        "modified": "2026-05-11",
+        "url": "https://drive.google.com/file/d/1Cau2niFXaQ0oAglKKugOFxuRrFyvePOI/view"
+      },
+      {
+        "id": "1VJ4TUuAqfcypdKdfB4OjrX1UqDME0qEP",
+        "title": "Critical Mineral Traceability for Energy and Economic Security",
+        "mime": "pdf",
+        "modified": "2026-05-20",
+        "url": "https://drive.google.com/file/d/1VJ4TUuAqfcypdKdfB4OjrX1UqDME0qEP/view"
+      },
+      {
+        "id": "1Ljv3cx_Inwycpcl0uIQGdNDMjX3QsNtW",
+        "title": "US Bets Billions on Unproven Groups in Rare-Earths Deals",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1Ljv3cx_Inwycpcl0uIQGdNDMjX3QsNtW/view"
+      },
+      {
+        "id": "1tl7nmUEoV22RHnupL_ZEergSKGT9H40b",
+        "title": "US to Invest $1.6B in Rare Earths",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/1tl7nmUEoV22RHnupL_ZEergSKGT9H40b/view"
+      },
+      {
+        "id": "19AMGU9fNWl7ktl7XypyH81spG-A8fBd-",
+        "title": "Year in a Word — Rare Earths",
+        "mime": "pdf",
+        "modified": "2026-05-18",
+        "url": "https://drive.google.com/file/d/19AMGU9fNWl7ktl7XypyH81spG-A8fBd-/view"
+      },
+      {
+        "id": "1QmMA4E-yF-MDzkHiMdQL83vP8dv4jVDW",
+        "title": "Mine to Microchip — Critical Minerals Supply Chain",
+        "mime": "html",
+        "modified": "2026-05-20",
+        "url": "https://drive.google.com/file/d/1QmMA4E-yF-MDzkHiMdQL83vP8dv4jVDW/view"
+      },
+      {
+        "id": "19juHZw_PqIrS2-D1fbqFTzpH-NZDsPal",
+        "title": "בחינת ההיתכנות הכלכלית למחזור מינרלים קריטיים מפסולת אלקטרונית",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/19juHZw_PqIrS2-D1fbqFTzpH-NZDsPal/view"
+      },
+      {
+        "id": "1jjoyzTN4vyGSitYXxLSYPxbwhSG22swLVWzFgCbagIo",
+        "title": "סיכום דיון בין־משרדי — החלטת ממשלה: מינרלים קריטיים (מאי 2026)",
+        "mime": "document",
+        "modified": "2026-05-10",
+        "url": "https://docs.google.com/document/d/1jjoyzTN4vyGSitYXxLSYPxbwhSG22swLVWzFgCbagIo/edit"
+      }
+    ],
+    "t3-1f": [
+      {
+        "id": "1J0a1WYrp62K0S_utkbWa2OqLjpilO7js",
+        "title": "D3 — Edge Nodes Taxonomy & Monitoring Methodology (2024)",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1J0a1WYrp62K0S_utkbWa2OqLjpilO7js/view"
+      },
+      {
+        "id": "1E-mV0mFUCymgUNOPBA1ICf3ZOV_gPFdamCO4Cq7LTro",
+        "title": "אומדן עלות־תועלת לתשתיות בינה מלאכותית (1.11.26)",
+        "mime": "spreadsheet",
+        "modified": "2026-01-20",
+        "url": "https://docs.google.com/spreadsheets/d/1E-mV0mFUCymgUNOPBA1ICf3ZOV_gPFdamCO4Cq7LTro/edit"
+      },
+      {
+        "id": "1j8S5X838Yse3cTxmQNDG76lFMXNHo6-Wp-HDyKmaD8Q",
+        "title": "סיכום דיון 1 — חוות שרתים ומשק אנרגיה",
+        "mime": "document",
+        "modified": "2025-12-11",
+        "url": "https://docs.google.com/document/d/1j8S5X838Yse3cTxmQNDG76lFMXNHo6-Wp-HDyKmaD8Q/edit"
+      },
+      {
+        "id": "1z7pPiTGJ_8vUldQL6zsY0pmDn4zW-M-9PRjXHQeYdVk",
+        "title": "סיכום חוות שרתים",
+        "mime": "document",
+        "modified": "2025-11-25",
+        "url": "https://docs.google.com/document/d/1z7pPiTGJ_8vUldQL6zsY0pmDn4zW-M-9PRjXHQeYdVk/edit"
+      },
+      {
+        "id": "1hcCQp6t_vY5gCnb2BDwkFL6uGQ1H-63O",
+        "title": "Data Centres — Planning, Policy, Sustainability, Resilience (UK, Nov 2025)",
+        "mime": "pdf",
+        "modified": "2025-11-25",
+        "url": "https://drive.google.com/file/d/1hcCQp6t_vY5gCnb2BDwkFL6uGQ1H-63O/view"
+      },
+      {
+        "id": "1_MIHJkU9r1NSGj0VeBRwUUAPPmC5ukMbpgHk8rbR6pA",
+        "title": "UK Policy — Data Centres",
+        "mime": "document",
+        "modified": "2026-05-27",
+        "url": "https://docs.google.com/document/d/1_MIHJkU9r1NSGj0VeBRwUUAPPmC5ukMbpgHk8rbR6pA/edit"
+      },
+      {
+        "id": "1LZpvDos4kBVCZ1iCuNDOuem82UJrEtqcESp8NSzWVRg",
+        "title": "Green Data Centre Policy Database v2",
+        "mime": "spreadsheet",
+        "modified": "2026-05-27",
+        "url": "https://docs.google.com/spreadsheets/d/1LZpvDos4kBVCZ1iCuNDOuem82UJrEtqcESp8NSzWVRg/edit"
+      },
+      {
+        "id": "1grI5PFdg02nDIh-jk1zqNdsOqduNyiW_7xFDMH6jbsc",
+        "title": "Digital Infrastructure and Energy — OECD EPC",
+        "mime": "document",
+        "modified": "2026-05-10",
+        "url": "https://docs.google.com/document/d/1grI5PFdg02nDIh-jk1zqNdsOqduNyiW_7xFDMH6jbsc/edit"
+      },
+      {
+        "id": "1yAfOUXvsul1g8sMrUU_byMrsIXHTMe9RmvBOz0S6cic",
+        "title": "OECD EPC Talk — Slides (May 2026)",
+        "mime": "document",
+        "modified": "2026-04-19",
+        "url": "https://docs.google.com/document/d/1yAfOUXvsul1g8sMrUU_byMrsIXHTMe9RmvBOz0S6cic/edit"
+      },
+      {
+        "id": "1sOe7X97idok38R53A5vlYhQcqOZdXPrd",
+        "title": "Limits to AI Growth — Ecological and Social Consequences of Scaling",
+        "mime": "pdf",
+        "modified": "2025-12-11",
+        "url": "https://drive.google.com/file/d/1sOe7X97idok38R53A5vlYhQcqOZdXPrd/view"
+      }
+    ],
+    "t3-1g": [
+      {
+        "id": "18E4a6S1rZXkVnNgyL-fPJ3GSfbIau2Ix3i1OX_x429c",
+        "title": "נייר מדיניות — תשתיות אנרגיה לבינה מלאכותית",
+        "mime": "document",
+        "modified": "2026-05-27",
+        "url": "https://docs.google.com/document/d/18E4a6S1rZXkVnNgyL-fPJ3GSfbIau2Ix3i1OX_x429c/edit"
+      },
+      {
+        "id": "1FH3y5QN47bgUTrr6ehesPo3u9alkw0J6",
+        "title": "פרסום מיוחד — בטחון מערכות חשמל 2025 (גרסה 3)",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1FH3y5QN47bgUTrr6ehesPo3u9alkw0J6/view"
+      },
+      {
+        "id": "18GSq7iysFtukwW50183cuybFcBIy4o2R",
+        "title": "פרסום מיוחד — בטחון מערכות חשמל 2025 (גרסה 2)",
+        "mime": "pdf",
+        "modified": "2025-12-04",
+        "url": "https://drive.google.com/file/d/18GSq7iysFtukwW50183cuybFcBIy4o2R/view"
+      },
+      {
+        "id": "1p9ALjFG3zEWnLScXr257qi8eFNninLI0",
+        "title": "דוח מצב משק החשמל 2024",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1p9ALjFG3zEWnLScXr257qi8eFNninLI0/view"
+      },
+      {
+        "id": "1doA_Epo2Wz_lopq60Sxtl_Ao8N4QkTDL",
+        "title": "דוח מצב משק האנרגיה 2023",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1doA_Epo2Wz_lopq60Sxtl_Ao8N4QkTDL/view"
+      },
+      {
+        "id": "1Q45ihVttoqNgLn_dSZo-fYJ45Au2D4dYztePFBKytb4",
+        "title": "טבלת השוואת תרחישים — V2",
+        "mime": "spreadsheet",
+        "modified": "2025-11-26",
+        "url": "https://docs.google.com/spreadsheets/d/1Q45ihVttoqNgLn_dSZo-fYJ45Au2D4dYztePFBKytb4/edit"
+      },
+      {
+        "id": "1l0ggXWK50GCkSR9KOr2rzeQJB6KVRO870E--YLrp1ig",
+        "title": "טבלת השוואת תרחישים",
+        "mime": "spreadsheet",
+        "modified": "2025-11-25",
+        "url": "https://docs.google.com/spreadsheets/d/1l0ggXWK50GCkSR9KOr2rzeQJB6KVRO870E--YLrp1ig/edit"
+      },
+      {
+        "id": "1Bg3p17kwd8QoseIsWYTY-cKnySWDwbEGvS1eL6vf7Fo",
+        "title": "AI — תשתיות אנרגיה (ישיבה 24.11.2025)",
+        "mime": "document",
+        "modified": "2025-11-25",
+        "url": "https://docs.google.com/document/d/1Bg3p17kwd8QoseIsWYTY-cKnySWDwbEGvS1eL6vf7Fo/edit"
+      },
+      {
+        "id": "1zlcpikpo7hm5K0eIZ22suWtWqLXjZ_v5",
+        "title": "Small Modular Reactors — Advances in SMR Developments (2024)",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1zlcpikpo7hm5K0eIZ22suWtWqLXjZ_v5/view"
+      },
+      {
+        "id": "1UwpkmwxJtniZQs-dsjWTSrhE5eS3y8gI",
+        "title": "Assessing the Implications of Integrating SMRs in Modern Power Systems",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1UwpkmwxJtniZQs-dsjWTSrhE5eS3y8gI/view"
+      },
+      {
+        "id": "1TQ9n9-rR41YFG_s6nCFkwMje9IkHZxP4",
+        "title": "Strategy for the Development and Deployment of SMRs in Europe",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1TQ9n9-rR41YFG_s6nCFkwMje9IkHZxP4/view"
+      },
+      {
+        "id": "18K4yaBPnnc7ce_VJXnzUol6-gwk4r0CY",
+        "title": "Payne Institute — Nuclear & SMR Non-Fuel Critical Minerals Supply Chain",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/18K4yaBPnnc7ce_VJXnzUol6-gwk4r0CY/view"
+      },
+      {
+        "id": "1dJPi5YU9vzbL0SCE638uxuDUiEDhgnSr",
+        "title": "SMRs for Developing Countries — Expectations and Evidence",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1dJPi5YU9vzbL0SCE638uxuDUiEDhgnSr/view"
+      }
+    ],
+    "t3-5": [
+      {
+        "id": "1o4I9FmjlNacgQOqsienV6dAdBpL8fx5T",
+        "title": "McKinsey — Israel's Productivity Opportunity (Economy Report)",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1o4I9FmjlNacgQOqsienV6dAdBpL8fx5T/view"
+      },
+      {
+        "id": "1iqxmeWptySAKFIlbVHS0nnX1f13fNkXM",
+        "title": "AI, Productivity, and Labor Markets — A Review of Empirical Evidence (ICLE)",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1iqxmeWptySAKFIlbVHS0nnX1f13fNkXM/view"
+      },
+      {
+        "id": "114qY2LKepTVGYsHLzA69ncLOTXdecKkv",
+        "title": "AI Methodologies — March 2026",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/114qY2LKepTVGYsHLzA69ncLOTXdecKkv/view"
+      },
+      {
+        "id": "1F4zL-omG-_JCFLCkWGnCiOBNC5-xzUlQ",
+        "title": "AWP 264 — AI Labour Market Effects (final)",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1F4zL-omG-_JCFLCkWGnCiOBNC5-xzUlQ/view"
+      },
+      {
+        "id": "1ebacnY9xqguaXHYkhmAmkdYqAetQ-Zuj",
+        "title": "CEPR — AI and the Labor Market (chep-5-e-2024)",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1ebacnY9xqguaXHYkhmAmkdYqAetQ-Zuj/view"
+      },
+      {
+        "id": "1Oy9kVFe2HDogpxMLb9Dzi6sKQ0_v6OnW",
+        "title": "AI & Productivity — Recent Empirical Estimates (s44491-026-00003-y)",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1Oy9kVFe2HDogpxMLb9Dzi6sKQ0_v6OnW/view"
+      },
+      {
+        "id": "13DGpgbq2fqj4h4LmwMCqSSc__2tQV_Rq",
+        "title": "AI Adoption and Worker Productivity (working paper)",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/13DGpgbq2fqj4h4LmwMCqSSc__2tQV_Rq/view"
+      },
+      {
+        "id": "1z8rQj93svmU4A7NjWURRx8xd6Ctk9IKd",
+        "title": "BIS Working Paper 140 — AI in Labour Markets",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1z8rQj93svmU4A7NjWURRx8xd6Ctk9IKd/view"
+      },
+      {
+        "id": "1UX6DLq5yEP_mkutd2wMgLn3Q9AagHHAw",
+        "title": "European Commission — AI Skills and Labour Impact",
+        "mime": "pdf",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1UX6DLq5yEP_mkutd2wMgLn3Q9AagHHAw/view"
+      },
+      {
+        "id": "1HSZS0ChgjSDCvhIJH-dS4RtpstP0TLbO",
+        "title": "Preprint 202603.0399 — AI Productivity Methodology",
+        "mime": "html",
+        "modified": "2026-05-26",
+        "url": "https://drive.google.com/file/d/1HSZS0ChgjSDCvhIJH-dS4RtpstP0TLbO/view"
+      }
+    ],
+    "t4-2": [
+      {
+        "id": "178GaQn9oFspcdUq5l6Ra3WwQ11bydhqM",
+        "title": "How to Build a Regulatory Sandbox — A Practical Guide for Policy Makers",
+        "mime": "pdf",
+        "modified": "2025-04-09",
+        "url": "https://drive.google.com/file/d/178GaQn9oFspcdUq5l6Ra3WwQ11bydhqM/view"
+      }
+    ],
+    "t4-1": [
+      {
+        "id": "1xMbJujAEnVjJoLADdMwXnP1-B5jH6XlN",
+        "title": "Trein (2023) — Policy Instruments and Their Implementation",
+        "mime": "pdf",
+        "modified": "2026-05-27",
+        "url": "https://drive.google.com/file/d/1xMbJujAEnVjJoLADdMwXnP1-B5jH6XlN/view"
+      }
+    ]
+  }
+}
